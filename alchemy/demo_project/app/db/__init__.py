@@ -1,5 +1,10 @@
-from .models.base import Base
-from .models.game import Product
-from .models.publisher import Publisher
-from .session import engine, Session
+from .models import Base, Game, Publisher
+from .session import Session, engine
 
+__all__ = [
+    "Base",
+    "Game",
+    "Publisher",
+    "Session",
+    "engine",
+]

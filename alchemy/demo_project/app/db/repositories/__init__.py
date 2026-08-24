@@ -1,3 +1,7 @@
 from .base_repository import BaseRepository
-from sqlalchemy import select
-from models import *
+from .game_repository import GameRepository
+
+__all__ = [
+    "BaseRepository",
+    "GameRepository",
+]
